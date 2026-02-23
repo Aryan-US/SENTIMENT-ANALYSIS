@@ -21,3 +21,9 @@ To enhance interpretability, the project includes multiple visual diagrams. A se
 Overall, this project demonstrates how NLP and machine learning can be applied to textual data to extract meaningful sentiment insights. By using a built-in and less commonly used dataset, the analysis remains robust, reproducible, and academically distinctive. The project successfully fulfills all objectives, including data preprocessing, model implementation, evaluation, visualization, and insight generation, making it suitable for academic submission and real-world text analytics applications.
 
 # OUTPUT
+
+mg width="570" height="441" alt="Image" src="https://github.com/user-attachments/assets/4a0baee6-9154-4dfc-9d93-a0a3bb876bd9" />
+
+<img width="585" height="503" alt="Image" src="https://github.com/user-attachments/assets/ffaeac92-55b4-4029-96e4-8751f1bb4c34" />
+
+<img width="591" height="391" alt="Image" src="https://github.com/user-attachments/assets/2f742f5d-8b4b-42ed-b8fe-ba3077b9a332" />
